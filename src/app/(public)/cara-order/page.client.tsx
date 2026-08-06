@@ -58,7 +58,7 @@ export default function PageClient() {
                         <h2 className="text-4xl lg:text-6xl font-bold text-white mb-4">Siap Memulai Perjalananmu?</h2>
                         <p className="text-white/65 mb-8 font-medium text-xl">Konsultasi pertama gratis. Tidak ada kewajiban apapun di awal.</p>
                         <Button variant={"secondary"} className="p-5 font-bold" nativeButton={false} render={
-                            <Link href="/daftar-harga">
+                            <Link href="/layanan">
                                 Lihat Paket &amp; Harga <ArrowRight className="w-4 h-4" />
                             </Link>
                         }>
